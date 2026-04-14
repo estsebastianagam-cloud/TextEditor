@@ -1,5 +1,6 @@
 import java.util.*;
 import java.io.*;
+
 class Main { //Prueba commit
     public static void main(String[] args) throws Exception{
         File file=new File("randomtext.txt");
