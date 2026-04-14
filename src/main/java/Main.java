@@ -15,7 +15,7 @@ class Main { //Prueba de clonado (first commit)
             l.add(new StringBuilder("\n"));
         }
         Editor edit=new Editor(l);
-        sc=new Scanner(System.in);
+        // sc=new Scanner(System.in);
         while(true)
         {
             System.out.println("S - Save and Exit");
@@ -33,7 +33,7 @@ class Main { //Prueba de clonado (first commit)
             else if(input.equals("B")) edit.backward();
             else if(input.equals("b")) edit.beginning();
             else if(input.equals("e")) edit.ending();
-            else if(input.equals("i")) edit.insert(sc.nextLine());
+            else if(input.equals("i")) edit.insert(Input.leerString("Texto a insertar: "));
             else if(input.equals("d")) edit.delete();
             System.out.print("\033[H\033[2J");  
             System.out.flush();
