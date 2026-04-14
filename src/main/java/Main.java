@@ -15,16 +15,17 @@ class Main { //Prueba de clonado (first commit)
             l.add(new StringBuilder("\n"));
         }
         Editor edit=new Editor(l);
-        // sc=new Scanner(System.in);
+        // sc=new Scanner(System.in); 
         while(true)
         {
-            System.out.println("S - Save and Exit");
-            System.out.println("F - Move Forward");
-            System.out.println("B - Move Backward");
-            System.out.println("b - Move to Beginning of Line");
-            System.out.println("e - Move to End of Line");
-            System.out.println("i - Insert");
-            System.out.println("d - Delete");
+            System.out.println("\n=== EDITOR ===");
+            System.out.println("S - Guardar y salir");
+            System.out.println("F - Avanzar");
+            System.out.println("B - Retroceder");
+            System.out.println("b - Inicio de línea");
+            System.out.println("e - Fin de línea");
+            System.out.println("i - Insertar");
+            System.out.println("d - Eliminar");
             edit.print();
             edit.printCursor();
             String input = Input.leerString("Ingrese opcion:");
