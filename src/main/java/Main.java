@@ -15,7 +15,7 @@ class Main { //Prueba de clonado (first commit)
             l.add(new StringBuilder("\n"));
         }
         Editor edit=new Editor(l);
-        // sc=new Scanner(System.in); 
+        Scanner sc=new Scanner(file); 
         while(true)
         {
             System.out.println("\n=== EDITOR ===");
