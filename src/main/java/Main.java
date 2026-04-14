@@ -2,10 +2,10 @@ import java.util.*;
 import java.io.*;
 import com.murcia.utils.*; //Se agrego la libreria 1.0.0
 
-class Main { //Prueba de clonado (commit)
+class Main { //Prueba de clonado (first commit)
     public static void main(String[] args) throws Exception{
         File file=new File("randomtext.txt");
-        Scanner sc=new Scanner(file);
+        // Scanner sc=new Scanner(file); - Se elima el scanner, para usar input
         LinkedList<StringBuilder> l=new LinkedList<StringBuilder>();
         while(sc.hasNextLine()) {
             String line=sc.nextLine();
@@ -27,7 +27,7 @@ class Main { //Prueba de clonado (commit)
             System.out.println("d - Delete");
             edit.print();
             edit.printCursor();
-            String input=sc.nextLine();
+            String input = Input.leerString("Ingrese opcion:");
             if(input.equals("S")) break;
             else if(input.equals("F")) edit.forward();
             else if(input.equals("B")) edit.backward();
